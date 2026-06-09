@@ -76,6 +76,7 @@ public class LoginPage extends Base_Class implements LoginpageInterfaceElements{
 	public void clickLoginButton()
 	{
 	    click(login);
+	    navigateDriver("back");
 	}
 
 	public void clearLoginFields()

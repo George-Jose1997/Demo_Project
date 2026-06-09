@@ -88,7 +88,7 @@ public class ContactAccountService extends Base_Class implements AccountServiceI
 	public void  getContactSuccessText()
 	{
 		//explicitlyWait(text,5);
-	     //getText(text);
+	    // getText(text);
 	     System.out.println("successfully");
 	}
 }
