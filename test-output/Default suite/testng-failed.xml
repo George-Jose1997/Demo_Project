@@ -3,19 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.runner.FrameWorkcompanyBasedRun">
+      <class name="com.testNG.ParameterTest">
         <methods>
-          <include name="tearDown"/>
-          <include name="launchUrl"/>
-          <include name="extentReportTearDownMethod"/>
-          <include name="setupBrowser"/>
-          <include name="extentReportStartUp"/>
-          <include name="RegisterPage"/>
-          <include name="loginTest" invocation-numbers="0 1 2 3 4 5"/>
-          <include name="closeUrl"/>
-          <include name="closebrowser"/>
+          <include name="login"/>
         </methods>
-      </class> <!-- com.runner.FrameWorkcompanyBasedRun -->
+      </class> <!-- com.testNG.ParameterTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

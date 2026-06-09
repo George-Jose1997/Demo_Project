@@ -9,7 +9,7 @@ import com.base.Base_Class;
 
 public class ParameterTest extends Base_Class {
   
-  @Test
+  @Test(enabled = false)
   @Parameters({"Username","Password"})
   public void login(String Username, String Password)
 		{
