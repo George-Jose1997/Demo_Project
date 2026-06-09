@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <test name="SmokeTest">
+
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <exclude name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.testNG.grouping"/>
+        </classes>
+
+    </test>
+
+</suite>

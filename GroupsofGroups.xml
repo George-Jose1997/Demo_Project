@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Suite">
+
+    <test name="Regression">
+
+        <groups>
+            <define name="smokeAndSanity">
+                <include name="smoke"/>
+                <include name="sanity"/>
+            </define>
+
+            <run>
+                <include name="smokeAndSanity"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="com.testNG.GroupsofGroups"/>
+        </classes>
+
+    </test>
+
+</suite>
